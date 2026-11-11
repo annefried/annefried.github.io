@@ -12,6 +12,13 @@ Most of my articles can be found in the <a href="https://aclanthology.org/people
 
 {% include base_path %}
 
+2027
+----
+
+Georg Hofmann, Andreas Hartmann, Fabio Mariani, and Annemarie Friedrich. <strong>Large Language Models in Historical Studies:
+From Short Answer Scoring to Subject Indexing.</strong> Accepted to the Seventh Conference on Computational Humanities Research. January 2027. Manchester, UK.
+
+
 
 2026
 ----
@@ -57,7 +64,7 @@ Valentin Knappich, Annemarie Friedrich, Anna Hätty and Simon Razniewski. <a hre
 
 Christian Jaumann, Andreas Wiedholz, Annemarie Friedrich. <a href="https://aclanthology.org/2025.findings-acl.412/">	LGAR: Zero-Shot LLM-Guided Neural Ranking for Abstract Screening in Systematic Literature Reviews</a>. In: Findings of the Association for Computational Linguistics: ACL 2025. Vienna, Austria.<br/>
 
-Bolei Ma, Yuting Li, Wei Zhou, Ziwei Gong, Yang Janet Liu, Katja Jasinskaja, Annemarie Friedrich, Julia Hirschberg, Frauke Kreuter, Barbara Plank. <a href="https://aclanthology.org/2025.acl-long.425/">Pragmatics in the Era of Large Language Models: A Survey on Datasets, Evaluation, Opportunities and Challenges</a>. In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). Vienna, Austria.<br/>
+Bolei Ma, Yuting Li, Wei Zhou, Ziwei Gong, Yang Janet Liu, Katja Jasinskaja, Annemarie Friedrich, Julia Hirschberg, Frauke Kreuter, Barbara Plank. <a href="https://aclanthology.org/2025.acl-long.425/">Pragmatics in the Era of Large Language Models: A Survey on Datasets, Evaluation, Opportunities and Challenges</a>. In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025. Vienna, Austria.<br/>
 
 Wei Zhou, Mohsen Mesgar, Heike Adel, Annemarie Friedrich. <a href="https://aclanthology.org/2025.findings-acl.117/">Texts or Images? A Fine-grained Analysis on the Effectiveness of Input Representations and Models for Table Question Answering</a>. In: Findings of the Association for Computational Linguistics: ACL 2025. Vienna, Austria. <br/>
 
