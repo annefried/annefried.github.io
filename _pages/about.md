@@ -51,8 +51,6 @@ PostDocs
 PhD Students
 ------------
 
-* Wei Zhou (2023-2026), Querying over Tabular Data with Large Language Models:
-Analysis, Modeling and Evaluation, co-advised with Heike Adel (Hochschule der Medien Stuttgart) and Mohsen Mesgar (Bosch Center for Artificial Intelligence)
 * Valentin Knappich (2023-2026), Large Language Models for
 Patent Generation and Examination, co-advised with Anna Haetty (Bosch Center for Artificial Intelligence) and Simon Razniewski (TU Dresden)
 * Timo Schrader (2023-2026), Combining Neural Language Models with Structured Knowledge Representations for Robust Reasoning and Knowledge Construction, co-advised with Lukas Lange (Bosch Center for Artificial Intelligence) and Simon Razniewski (TU Dresden)
@@ -67,6 +65,8 @@ I also work very closely with the following PhD students:
 
 Past PhD Students
 -----------------
+* [Wei Zhou](https://zzzzzzzw-17.github.io/) (2023-2026), Querying over Tabular Data with Large Language Models:
+Analysis, Modeling and Evaluation, co-advised with Heike Adel (Hochschule der Medien Stuttgart) and Mohsen Mesgar (Bosch Center for Artificial Intelligence)
 * [Stefan Grünewald](https://stgrue.net/) (2019-2023), Syntactic Dependencies and Beyond: Robust Neural Architectures and Quality-Enhanced Corpora for Structured Prediction in NLP, co-advised with Jonas Kuhn (University of Stuttgart) -- now Senior Data Scientist for AI Enabling at the Bosch Center for Artificial Intelligence
 * [Subhash Pujari Chandra](https://scholar.google.com/citations?user=Pda-ntQAAAAJ&hl=en) (2019-2023), Neural Patent Classification beyond Title and Abstract: Leveraging Patent Text and Metadata, co-advised with Michael Gertz (Heidelberg University) and Jannik Strötgen (FH Karlsruhe) -- now Research Scientist at the Bosch Center for Artificial Intelligence
 

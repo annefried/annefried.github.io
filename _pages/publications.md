@@ -15,15 +15,17 @@ Most of my articles can be found in the <a href="https://aclanthology.org/people
 2027
 ----
 
-Georg Hofmann, Andreas Hartmann, Fabio Mariani, and Annemarie Friedrich. <strong>Large Language Models in Historical Studies:
-From Short Answer Scoring to Subject Indexing.</strong> Accepted to the Seventh Conference on Computational Humanities Research. January 2027. Manchester, UK.
+Sophie Henning, Georg Hofmann, Alexander Schulte, Alexander Fraser, Annemarie Friedrich. <a href="https://arxiv.org/abs/2609.26468">How to Estimate Whether You Have Found Several Needles in a Haystack: Measuring Calibration in Multi-Label Text Classification</a>. Accepted to Findings of EACL 2027.
+
+Georg Hofmann, Andreas Hartmann, Fabio Mariani, and Annemarie Friedrich. <a href="https://anthology.ach.org/volumes/vol0007/large-language-models-in-historical-studies-from-short/">Large Language Models in Historical Studies:
+From Short Answer Scoring to Subject Indexing.</a> Accepted to the Seventh Conference on Computational Humanities Research. January 2027. Manchester, UK.
 
 
 
 2026
 ----
 
-Timo Pierre Schrader, Annemarie Friedrich, Simon Razniewski, and Lukas Lange. <strong>The Canonical Order Problem: When Large Language Models Are Unreliable Knowledge Bases for Multi-Valued Relations</strong>. <i>Accepted to AKBC 2026.</i>
+Timo Pierre Schrader, Annemarie Friedrich, Simon Razniewski, and Lukas Lange. <a href="https://aclanthology.org/2026.akbc-1.5/">The Canonical Order Problem: When Large Language Models Are Unreliable Knowledge Bases for Multi-Valued Relations</a>. <i>Accepted to AKBC 2026.</i>
 
 Hanna Schmück, Veronika Urban, Xaver Krückl, Sonja Zeman, Claudia Claridge, and Annemarie Friedrich. 2026. <a href="https://aclanthology.org/2026.law-main.8/">Cross-Linguistic Situation Entity Segmentation for Discourse Analysis in Diachronic English and German Text.</a> In Proceedings of the 20th Linguistic Annotation Workshop (LAW XX), pages 95–112, San Diego, California, USA. Association for Computational Linguistics.
 
