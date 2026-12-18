@@ -25,7 +25,7 @@ From Short Answer Scoring to Subject Indexing.</a> Accepted to the Seventh Confe
 2026
 ----
 
-Timo Pierre Schrader, Annemarie Friedrich, Simon Razniewski, and Lukas Lange. <a href="https://aclanthology.org/2026.akbc-1.5/">The Canonical Order Problem: When Large Language Models Are Unreliable Knowledge Bases for Multi-Valued Relations</a>. <i>Accepted to AKBC 2026.</i>
+Timo Pierre Schrader, Annemarie Friedrich, Simon Razniewski, and Lukas Lange. 2026. <a href="https://aclanthology.org/2026.akbc-1.5/">The Canonical Order Problem: When Large Language Models Are Unreliable Knowledge Bases for Multi-Valued Relations</a>. In Proceedings of the 11th Workshop on Automated Knowledge Base Construction (AKBC 2026), pages 45–55, Budapest, Hungary. Association for Computational Linguistics.
 
 Hanna Schmück, Veronika Urban, Xaver Krückl, Sonja Zeman, Claudia Claridge, and Annemarie Friedrich. 2026. <a href="https://aclanthology.org/2026.law-main.8/">Cross-Linguistic Situation Entity Segmentation for Discourse Analysis in Diachronic English and German Text.</a> In Proceedings of the 20th Linguistic Annotation Workshop (LAW XX), pages 95–112, San Diego, California, USA. Association for Computational Linguistics.
 
