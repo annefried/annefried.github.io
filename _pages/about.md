@@ -44,8 +44,8 @@ I am interested in understanding and modeling interactions at the syntax-semanti
 
 PostDocs
 ------------
-* Fabio Mariani, Wissenschaftlicher Mitarbeiter
-* [Hanna Schmück](https://hannaschmueck.github.io/), Wissenschaftliche Mitarbeiterin
+* [Yarik Menchaca Resendiz](https://scholar.google.com/citations?user=1Ry0CUkAAAAJ&hl=es), PostDoc, 2027
+* [Hanna Schmück](https://hannaschmueck.github.io/), Wissenschaftliche Mitarbeiterin (2025-)
 
 
 PhD Students
@@ -74,6 +74,7 @@ Analysis, Modeling and Evaluation, co-advised with Heike Adel (Hochschule der Me
 
 Alumni
 ------
+* [Fabio Mariani](https://scholar.google.com/citations?user=POqsstsAAAAJ&hl=en), Akademischer Rat/PostDoc (2025-2026)
 * [Jakob Prange](https://jakpra.github.io/), Akademischer Rat/PostDoc (2023-2025)
 
 
